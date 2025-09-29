@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+.env
+dist/
+build/
+
+# React
+.vite/
+*.log
+
+# Mobile
+android/
+ios/
+
+# OS files
+.DS_Store
+Thumbs.db
